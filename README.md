@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,50:047857,100:34d399&height=210&section=header&text=Mini-Bank&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Admin-Operated%20Core%20Banking%20%26%20e-Passbook%20Web%20Platform&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Mini-Bank Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,50:047857,100:34d399&height=210&section=header&text=Mini-Bank&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Admin-Operated%20Core%20Banking%20and%20e-Passbook%20Web%20Platform&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Mini-Bank Banner" />
 
 <br />
 
