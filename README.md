@@ -1,26 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=Mini-Bank&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=Admin-Operated%20Core%20Banking%20and%20e-Passbook%20Web%20Platform&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="Mini-Bank Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,50:047857,100:34d399&height=210&section=header&text=Mini-Bank&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Admin-Operated%20Core%20Banking%20and%20e-Passbook%20Web%20Platform&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Mini-Bank Banner" />
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=34D399&center=true&vCenter=true&width=760&height=34&lines=Core+Banking+Ledger+with+Gmail+SMTP+OTP+Verification;Binary+KYC+Document+Vault+and+Pillow+Photo+Watermarking;Instant+WeasyPrint+PDF+e-Passbook+Generation" alt="Animated Highlights" />
+  </p>
+
 
 <br />
 
 <!-- Tech Stack Badges -->
 <p>
-  <img src="https://img.shields.io/badge/Python-3.10+-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-3.1-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Flask" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-2.0-1E293B?logo=sqlalchemy&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/SQLite-Database-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="SQLite" />
-  <img src="https://img.shields.io/badge/WeasyPrint-PDF%20Engine-1E293B?logo=adobeacrobatreader&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="WeasyPrint" />
-  <img src="https://img.shields.io/badge/Pillow-Watermarking-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Pillow" />
-  <img src="https://img.shields.io/badge/Bootstrap-5.3-1E293B?logo=bootstrap&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Bootstrap 5" />
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-3.1-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-2.0-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/WeasyPrint-PDF%20Engine-047857?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="WeasyPrint" />
+  <img src="https://img.shields.io/badge/Pillow-Watermarking-10B981?style=for-the-badge&logo=python&logoColor=white" alt="Pillow" />
+  <img src="https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap 5" />
 </p>
 
 <!-- GitHub Dynamic Badges -->
 <p>
-  <a href="https://github.com/j-pushkaraj/Mini-Bank/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/Mini-Bank?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" /></a>
-  <a href="https://github.com/j-pushkaraj/Mini-Bank/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/Mini-Bank?logo=git&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" /></a>
-  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Mini-Bank?logo=files&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Mini-Bank?logo=clockify&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Last Commit" />
+  <a href="https://github.com/j-pushkaraj/Mini-Bank/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/Mini-Bank?style=for-the-badge&color=047857&logo=github" alt="GitHub Stars" /></a>
+  <a href="https://github.com/j-pushkaraj/Mini-Bank/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/Mini-Bank?style=for-the-badge&color=059669&logo=git" alt="GitHub Forks" /></a>
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Mini-Bank?style=for-the-badge&color=10b981&logo=files&logoColor=white" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Mini-Bank?style=for-the-badge&color=022c22&logo=clockify&logoColor=white" alt="Last Commit" />
 </p>
 
 <!-- Quick Navigation -->
@@ -37,11 +41,11 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="overview"></a>
-## Executive Overview
+## 🏦 Executive Overview
 
 **Mini-Bank** is an admin-operated core banking web application built with **Flask**, **SQLAlchemy**, **WeasyPrint**, and **Flask-Mail**. Designed around real-world branch operations, it enables bank administrators to onboard customers with binary KYC document storage (Aadhar, PAN, and watermarked photo), execute OTP-verified **Credit**, **Debit**, and **Inter-Account Fund Transfer** operations, maintain an auditable **IST-timestamped transaction ledger**, and generate print-ready **PDF e-Passbooks** on demand.
 
@@ -49,11 +53,11 @@
 > Every monetary operation (Credit, Debit, and Transfer) enforces a **2-phase Email OTP verification** flow backed by a 5-minute expiry and single-use database token before balances are mutated.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="features"></a>
-## Key Features
+## ✨ Key Features
 
 | Module | Capability | Implementation Highlights |
 | :--- | :--- | :--- |
@@ -67,11 +71,11 @@
 | 🕒 **IST Timezone Formatting** | Localized ledger timestamps | Custom Jinja2 `ist` filter converts UTC timestamps to `DD-MM-YYYY hh:mm AM/PM` (UTC+5:30). |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="architecture"></a>
-## System Architecture & Transaction Flow
+## 🏗️ System Architecture & Transaction Flow
 
 ```mermaid
 flowchart TD
@@ -104,43 +108,43 @@ flowchart TD
     Passbook --> DB_Txn
     DocStream --> DB_Acc
 
-    style Admin fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style Flask fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style Onboard fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style TxnEngine fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style Passbook fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style DocStream fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style OTPMod fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style SMTP fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style Customer fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style DB_Acc fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style DB_Txn fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style DB_OTP fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
+    style Admin fill:#022c22,stroke:#34d399,stroke-width:2px,color:#ffffff
+    style Flask fill:#047857,stroke:#a7f3d0,stroke-width:2px,color:#ffffff
+    style Onboard fill:#065f46,stroke:#34d399,stroke-width:1.5px,color:#ecfdf5
+    style TxnEngine fill:#065f46,stroke:#34d399,stroke-width:1.5px,color:#ecfdf5
+    style Passbook fill:#065f46,stroke:#34d399,stroke-width:1.5px,color:#ecfdf5
+    style DocStream fill:#065f46,stroke:#34d399,stroke-width:1.5px,color:#ecfdf5
+    style OTPMod fill:#0f766e,stroke:#5eead4,stroke-width:2px,color:#ffffff
+    style SMTP fill:#115e59,stroke:#99f6e4,stroke-width:2px,color:#ffffff
+    style Customer fill:#ecfdf5,stroke:#047857,stroke-width:2px,color:#022c22
+    style DB_Acc fill:#1e293b,stroke:#34d399,stroke-width:2px,color:#f8fafc
+    style DB_Txn fill:#1e293b,stroke:#34d399,stroke-width:2px,color:#f8fafc
+    style DB_OTP fill:#1e293b,stroke:#34d399,stroke-width:2px,color:#f8fafc
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="tech-stack"></a>
-## Tech Stack
+## 🛠️ Tech Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Backend Framework** | ![Flask](https://img.shields.io/badge/Flask_3.1-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Blueprint routing, session auth, Jinja2 templating, and HTTP responses |
-| **ORM & Migrations** | ![SQLAlchemy](https://img.shields.io/badge/Flask--SQLAlchemy_&_Alembic-1E293B?logo=sqlalchemy&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Relational models (`Account`, `TransactionHistory`, `OTP`) and schema migrations |
-| **Database** | ![SQLite](https://img.shields.io/badge/SQLite-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Embedded persistence (`instance/bank.db`) including `LargeBinary` KYC storage |
-| **Email & OTP** | ![Flask-Mail](https://img.shields.io/badge/Flask--Mail-1E293B?logo=gmail&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | TLS SMTP delivery for 6-digit transaction verification codes |
-| **PDF Generation** | ![WeasyPrint](https://img.shields.io/badge/WeasyPrint_65.1-1E293B?logo=adobeacrobatreader&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | HTML-to-PDF conversion for customer e-Passbooks |
-| **Image & File Tools** | ![Pillow](https://img.shields.io/badge/Pillow_&_python--magic-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Photo watermark compositing and binary MIME type detection |
-| **Frontend UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap_5.3-1E293B?logo=bootstrap&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Responsive maroon-accented admin portal (`Cinzel` & `Montserrat` typography) |
+| **Backend Framework** | ![Flask](https://img.shields.io/badge/Flask_3.1-000000?style=flat-square&logo=flask&logoColor=white) | Blueprint routing, session auth, Jinja2 templating, and HTTP responses |
+| **ORM & Migrations** | ![SQLAlchemy](https://img.shields.io/badge/Flask--SQLAlchemy_&_Alembic-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) | Relational models (`Account`, `TransactionHistory`, `OTP`) and schema migrations |
+| **Database** | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) | Embedded persistence (`instance/bank.db`) including `LargeBinary` KYC storage |
+| **Email & OTP** | ![Flask-Mail](https://img.shields.io/badge/Flask--Mail-EA4335?style=flat-square&logo=gmail&logoColor=white) | TLS SMTP delivery for 6-digit transaction verification codes |
+| **PDF Generation** | ![WeasyPrint](https://img.shields.io/badge/WeasyPrint_65.1-047857?style=flat-square&logo=adobeacrobatreader&logoColor=white) | HTML-to-PDF conversion for customer e-Passbooks |
+| **Image & File Tools** | ![Pillow](https://img.shields.io/badge/Pillow_&_python--magic-10B981?style=flat-square&logo=python&logoColor=white) | Photo watermark compositing and binary MIME type detection |
+| **Frontend UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap_5.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white) | Responsive maroon-accented admin portal (`Cinzel` & `Montserrat` typography) |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="getting-started"></a>
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 - **Python 3.10+**
@@ -187,11 +191,11 @@ The server launches in debug mode at **`http://127.0.0.1:5000`**. Database table
 > - **Password:** `admin`
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="routes--reference"></a>
-## Routes & Database Reference
+## 📡 Routes & Database Reference
 
 ### Application Endpoints
 
@@ -222,11 +226,11 @@ The server launches in debug mode at **`http://127.0.0.1:5000`**. Database table
 </details>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="project-structure"></a>
-## Project Structure
+## 📁 Project Structure
 
 ```text
 Mini-Bank/
@@ -263,15 +267,15 @@ Mini-Bank/
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <div align="center">
 
-### Author
+### 👨‍💻 Author
 
 Built with ❤️ by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)**
 
-<img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="Mini-Bank Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,50:047857,100:34d399&height=110&section=footer" width="100%" alt="Mini-Bank Footer" />
 
 </div>
